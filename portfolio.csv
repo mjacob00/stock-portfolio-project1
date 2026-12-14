@@ -1,0 +1,23 @@
+# Simulated portfolio dataset for educational use only.
+# All prices are fictional USD values and do not represent live market quotes.
+Ticker,Company Name,Sector,Number of Shares,Average Purchase Price (USD),Current Price (USD)
+AAPL,Apple Inc.,Technology,85,148.20,192.45
+MSFT,Microsoft Corporation,Technology,40,312.50,428.10
+NVDA,NVIDIA Corporation,Technology,25,72.40,131.80
+GOOGL,Alphabet Inc. Class A,Communication Services,60,118.75,171.20
+AMZN,Amazon.com Inc.,Consumer Discretionary,55,142.10,186.90
+META,Meta Platforms Inc.,Communication Services,30,298.00,512.35
+JPM,JPMorgan Chase & Co.,Financials,70,138.40,212.75
+WMT,Walmart Inc.,Consumer Staples,90,52.80,81.15
+KO,The Coca-Cola Company,Consumer Staples,150,58.90,64.25
+XOM,Exxon Mobil Corporation,Energy,80,95.10,118.40
+UNH,UnitedHealth Group Inc.,Healthcare,18,485.00,542.60
+CVX,Chevron Corporation,Energy,45,162.30,148.75
+JNJ,Johnson & Johnson,Healthcare,50,165.80,154.20
+DIS,The Walt Disney Company,Communication Services,65,112.40,96.85
+NKE,NIKE Inc.,Consumer Discretionary,40,118.90,78.45
+BA,The Boeing Company,Industrials,22,215.60,178.30
+INTC,Intel Corporation,Technology,120,48.75,22.10
+PFE,Pfizer Inc.,Healthcare,200,42.15,26.80
+T,AT&T Inc.,Communication Services,180,21.40,19.85
+TSLA,Tesla Inc.,Consumer Discretionary,35,248.90,176.40
